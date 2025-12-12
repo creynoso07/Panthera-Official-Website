@@ -1,0 +1,174 @@
+/*--GENERAL STYLING WEBSITE--*/
+
+/*==FONT-FAMILY==*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&display=swap');
+
+html{
+  font-size: 100%;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0a0a0f;
+    color: #e3e3ea;
+    font-family: "Inter";
+}
+
+
+/*--HEADER--*/
+
+header {
+    background-color: #0f0f17;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid #2a2a3d;  
+}
+
+header h1 {
+    font-family: "Orbitron";
+    justify-content: center;
+    color: #8ae2ff;
+    font-size: 2rem;
+}
+
+/*--NAVEGATION--*/
+
+nav a {
+    margin-right: 25px;
+    padding-left: 20px;
+    color: rgb(172, 144, 172);
+    text-align: center;
+    justify-content: center;
+    font-family: "Inter"
+}
+
+nav a:hover {
+    color: #8ae2ff;
+    justify-content: center;
+
+}
+
+/*--SECTION--*/
+
+section {
+    text-align:left;
+    padding: 60px 30px;
+}
+
+header img{
+  position: absolute;
+  top: 25px;
+  left: 50px;
+
+}
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    text-align: center;
+    color: magenta;
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-top: 10px;
+}
+
+p {
+    max-width: 600px;
+    margin: 20px auto;
+    font-size: 18px;
+    font-family: "Inter";
+    display: flex;
+    justify-content: center;
+  
+}
+
+/*--ALBUM DETAILS--*/
+
+/*--TRACKLIST STYLIST--*/
+
+.album section {
+    text-align: center;
+    padding: 40px;
+    color:antiquewhite
+}
+
+.album section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #00e5ff;
+}
+
+/* Grid layout */
+.song-grid {
+    display: grid;
+    grid-template-columns: 180px 180px 180px;
+    justify-content: center;
+    font-family: "Orbitron";
+    gap: 15px;
+    width: 90%;
+    margin: auto;
+}
+
+/*--Individual track cards--*/
+.song-card {
+    background: #111;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+    border: 1px solid rgba(0, 255, 255, 0.1);
+}
+
+/*--SONG TITLE--*/
+.song-card h3 {
+    font-size: 17px;
+    margin-bottom: 6px;
+    color: #00e5ff;
+    font-weight: 600;
+}
+
+/*--Time text--*/
+.song-card p {
+    font-size: 15px;
+    text-align: center;
+}
+
+/*--Cards hover effect--*/
+.song-card:hover {
+    background: #00e5ff;
+    color: black;
+    box-shadow: 0px 0px 12px rgba(0, 255, 255, .6);
+}
+
+.song-card:hover h3 {
+    color: black;
+}
+
+/* --BUTTON STYLE-- */
+
+section a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 28px;
+    background-color: #8ae2ff;
+    color: #0a0a0f;
+    font-family: 'Orbitron', sans-serif;
+    border-radius: 2px;
+    font-weight: 600;
+}
+
+/*--FOOTER--*/
+
+footer {
+    background-color: #0f0f17;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #2a2a3d;
+    color: #b8b8c7;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #8ae2ff;
+}
